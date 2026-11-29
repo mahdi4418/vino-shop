@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+   <!-- صفحه اصلی -->
+   <url>
+      <loc>https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/</loc>
+      <lastmod>2024-05-24</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>1.00</priority>
+   </url>
+   
+   <!-- صفحه فروشگاه -->
+   <url>
+      <loc>https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#shop</loc>
+      <lastmod>2024-05-24</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.90</priority>
+   </url>
+
+   <!-- صفحه راهنمای رایحه -->
+   <url>
+      <loc>https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#guide</loc>
+      <lastmod>2024-05-24</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.80</priority>
+   </url>
+
+   <!-- صفحه داستان VINO (درباره ما) -->
+   <url>
+      <loc>https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#about</loc>
+      <lastmod>2024-05-24</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.80</priority>
+   </url>
+
+   <!-- صفحه پرسش‌های متداول -->
+   <url>
+      <loc>https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#faq</loc>
+      <lastmod>2024-05-24</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.70</priority>
+   </url>
+
+   <!-- صفحه تماس با ما -->
+   <url>
+      <loc>https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/#contact</loc>
+      <lastmod>2024-05-24</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.70</priority>
+   </url>
+</urlset>
