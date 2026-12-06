@@ -1,2 +1,4 @@
 User-agent: *
+Allow: /
+
 Sitemap: https://mahdi4418.github.io/vino-shop/sitemap.xml
